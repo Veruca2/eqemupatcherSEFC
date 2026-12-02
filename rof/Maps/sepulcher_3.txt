@@ -1,0 +1,14 @@
+P 443.250, -769.250, 11.375, 30, 90, 200, 2, Wrist:Agralta
+P -402.750, -1324.620, 64.750, 30, 90, 200, 2, Wrist:Othrys_the_Unremembered
+P -495.750, -183.125, 18.250, 30, 90, 200, 2, Feet:Bonemeal
+P 313.000, -141.250, -1.375, 30, 90, 200, 2, Feet:Nhalis_the_Last_Witness
+P 102.000, -530.875, 26.750, 30, 90, 200, 2, Head:Serev_the_Concordant
+P -101.500, -530.750, 26.750, 30, 90, 200, 2, Head:Vaelith_the_Sundered
+P -670.875, -240.625, 8.625, 30, 90, 200, 2, Chest:Ossuary_Keeper_Varn
+P 710.875, -1218.750, -4.875, 30, 90, 200, 2, Chest:The_Unwritten_Voice
+P -448.375, -666.875, 11.375, 30, 90, 200, 2, Hands:The_Ivory_Adjudicator
+P 668.250, -657.750, -1.375, 30, 90, 200, 2, Hands:Keeper_of_the_Rejected
+P -812.000, -1022.250, 1.375, 30, 90, 200, 2, Legs:Primordial_Steel
+P -600.125, -1163.500, -0.500, 30, 90, 200, 2, Legs:The_Sevenfold_Witness
+P 8.625, -957.250, 27.375, 30, 90, 200, 2, Arms:The_Exalted_Concordant
+P -247.500, -1201.500, 60.875, 30, 90, 200, 2, Arms:Kethra_the_Final_Testament
